@@ -441,6 +441,32 @@
         "url": "https://youtube.com/shorts/1axKLaq7OCM",
         "privacy": "public"
       }
+    },
+    "016-C017-en": {
+      "instagram": {
+        "ok": true,
+        "at": "2026-12-09T02:18:20.340Z",
+        "id": "18103067861672054"
+      },
+      "facebook": {
+        "ok": true,
+        "at": "2026-12-09T02:18:24.626Z",
+        "id": "1439124631635660"
+      },
+      "tiktok": {
+        "ok": true,
+        "at": "2026-12-09T02:18:50.607Z",
+        "publish_id": "v_inbox_file~v2.7717122563482208262",
+        "mode": "inbox",
+        "note": "TikTok uygulamasında taslak olarak bekliyor"
+      },
+      "youtube": {
+        "ok": true,
+        "at": "2026-12-09T02:18:52.049Z",
+        "id": "oKRNXej8-KE",
+        "url": "https://youtube.com/shorts/oKRNXej8-KE",
+        "privacy": "public"
+      }
     }
   }
 }
